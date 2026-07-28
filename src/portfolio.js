@@ -12,8 +12,8 @@ const illustration = {
 };
 
 const greeting = {
-  username: "nuelSBN",
-  title: "Hi all, I'm Emmanuel Igwenagu",
+  username: "Francisca",
+  title: "Hi, I'm Ifionu Francisca ",
   subTitle: emoji(
     "A passionate Frontend Software Developer 🚀 having 5+ years of experience in building Web and Mobile applications using JavaScript / TypeScript / Reactjs / Nodejs and some other cool libraries and frameworks."
   ),
@@ -25,12 +25,12 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/nuelsbn",
-  linkedin: "https://www.linkedin.com/in/emmanuel-igwenagu-a5918b218/",
-  gmail: "echinedu007@gmail.com",
+  github: "https://github.com/ekperefrancisca",
+  linkedin: "https://www.linkedin.com/in/francisca-ifionu-72245635b/",
+  gmail: "ekperefrancisca250@gmail.com",
   // gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/nuelsbn",
-  medium: "https://medium.com/@echinedu007",
+  facebook: "https://www.facebook.com/ekperefrancisca",
+  medium: "https://medium.com/@ekperefrancisca",
   stackoverflow: "https://stackoverflow.com/users/25435419/emmanuel-igwenagu",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
@@ -109,6 +109,18 @@ https://fontawesome.com/icons?d=gallery */
 const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
+      {
+      schoolName: "Kodex Africa information Technology company",
+      logo: require("./assets/images/bafuto.jpeg"), // Update to correct image path if necessary
+      subHeader: "Associate Degree in Web Design and Development",
+      duration: "March 2025 - December 2025",
+      desc: "Ranked in the top 5% of the program. Completed courses in Software Engineering, Web Security, Operating Systems, and more.",
+      descBullets: [
+        "Learned fundamentals of web development and UX design",
+        "Gained hands-on experience in HTML, CSS, JavaScript, and database management",
+        "Focused on real-world application through projects and team collaboration"
+      ]
+    },
     {
       schoolName: "Bafuto Institute of Management and Information Technology",
       logo: require("./assets/images/bafuto.jpeg"), // Update to correct image path if necessary
@@ -122,15 +134,15 @@ const educationInfo = {
       ]
     },
     {
-      schoolName: "University of Lagos",
+      schoolName: "Delta State University",
       logo: require("./assets/images/unilagLogo.jpeg"), // Update to correct image path if necessary
-      subHeader: "Bachelor's Degree in English Language",
-      duration: "2023",
-      desc: "Focused on language structure, literature, and communication skills.",
+      subHeader: "Bachelor's Degree in Geography and Regional Planning",
+      duration: "2017 - 2021",
+      desc: "focused on the study of human and physical geography, spatial analysis, and regional development. Engaged in research projects that explored urban planning and environmental sustainability.",
       descBullets: [
-        "Developed strong written and verbal communication skills",
-        "Analyzed and interpreted literary works across genres",
-        "Participated in various workshops and seminars on modern linguistics and literature"
+        "developed strong analytical and research skills through coursework and field studies",
+        "interpreted geographic data and created maps using GIS software",
+        "collaborated on projects that addressed regional planning challenges and proposed sustainable solutions"
       ]
     },
     {
